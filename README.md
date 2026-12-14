@@ -6,7 +6,7 @@ Soy Fabian, desarrollador full stack. Construyo software útil, simple de usar y
 
 En el frontend me importa que se vea bien y que se entienda sin explicaciones. En el backend, que esté bien estructurado, testeado y listo para escalar. También me encargo del deploy: llevar las cosas a producción y que se queden ahí.
 
-`Buscando mi primer rol en empresa · abierto a freelance · inglés C2`
+`Buscando mi primer rol en empresa · abierto a freelance · inglés nativo`
 
 <br />
 
@@ -32,7 +32,7 @@ backend        Node.js · Express · tRPC
 datos          MySQL · Drizzle · Firebase
 arquitectura   Hexagonal · SOLID · Testing · Git · Docker
 deploy         Vercel · Railway · Firebase · Cloudflare R2 · Cloudinary
-idiomas        Español (nativo) · Inglés (C2)
+idiomas        Español · Inglés — ambos nativos
 
 aprendiendo    Spring Boot · JPA · Flyway · PostgreSQL · CI/CD
 ```
@@ -59,6 +59,6 @@ aprendiendo    Spring Boot · JPA · Flyway · PostgreSQL · CI/CD
 <summary><sub>ENGLISH</sub></summary>
 <br />
 
-I'm Fabian, a full stack developer from Argentina. Frontend is my main area, backend my second strong one, and I handle deploys to production too. Currently building new features for Entre Hojas (a freelance e-commerce + admin system) and finishing my Systems Programming degree (2027). Fluent in English (C2). Looking for my first in-house role and open to freelance.
+I'm Fabian, a full stack developer from Argentina. Frontend is my main area, backend my second strong one, and I handle deploys to production too. Currently building new features for Entre Hojas (a freelance e-commerce + admin system) and finishing my Systems Programming degree (2027). Native English speaker. Looking for my first in-house role and open to freelance.
 
 </details>
